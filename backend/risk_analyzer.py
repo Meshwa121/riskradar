@@ -67,7 +67,7 @@ def combined_analyzer(state: RiskState) -> RiskState:
     Return ONLY the JSON object. No explanation, no markdown, no backticks.
     """
 
-    response = llm.invoke([HumanMessage(content=prompt)])
+    #response = llm.invoke([HumanMessage(content=prompt)])
 
     try:
         response = llm.invoke([HumanMessage(content=prompt)])
