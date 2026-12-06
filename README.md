@@ -137,7 +137,7 @@ Generate Risk Alert
 | Backend | FastAPI |
 | Agent Framework | LangGraph, LangChain |
 | LLM | Google Gemini 2.5 Flash Lite |
-| Embeddings | Gemini text-embedding-004 |
+| Embeddings | Gemini gemini-embedding-001 |
 | Vector Database | ChromaDB |
 | News Source | NewsAPI |
 | Weather Source | WeatherAPI |
